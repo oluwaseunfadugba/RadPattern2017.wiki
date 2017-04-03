@@ -7,7 +7,7 @@ As a stone dropped vertically into a pond produces waves that propagates outward
 
 <p align "center">
 [[/images/stone.jpeg]]
-
+Figure 1: Stone Water Ripple Clipart (https://clipartfest.com/categories/view/b4b464c1465e70fd62f1a14dbbbdc81b3604131c/stone-water-ripple-clipart.html)
 
 [**2.0 Governing Equations**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki/Governing-Equations)
 
