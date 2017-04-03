@@ -10,7 +10,8 @@ As a stone dropped vertically into a pond produces waves that propagates outward
 
 **2.0 Governing equations**
 
-Insert figure 2
+<p align "center">
+[[/images/rad_pattern.png]]
 
 Radiation pattern has been studied greatly in the field of seismology. Figure 2 shows theoretical radiation pattern of P- and S-waves from a strike slip fault oriented in the E-W direction. In the P-wave radiation pattern, the first motion in the first and third quadrants is positive (compression) while the first motion in the second and fourth quadrant is negative (dilation). The nodal planes in the P-wave radiation pattern are the E-W and N-S axes. It can be observed that the amplitude of the propagating P-wave is zero at locations on the nodal planes. Note that the amplitude of the S-wave radiation pattern is not zero on the nodal planes.
 
