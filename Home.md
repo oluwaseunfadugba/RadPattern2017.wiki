@@ -49,7 +49,7 @@ a.	**Single Couple**
 
 
 <p align "center">
-[[/images/displ_Single.png]]
+[[/images/Displ_Single.png]]
 
 
 
