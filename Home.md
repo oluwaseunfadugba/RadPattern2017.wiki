@@ -7,3 +7,6 @@ As a stone dropped vertically into a pond produces waves that propagates outward
 
 <p align "center">
 [[/images/stone.jpeg]]
+
+
+[**Governing Equations**](https://www.google.com)
