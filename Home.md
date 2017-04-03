@@ -7,9 +7,7 @@ As a stone dropped vertically into a pond produces waves that propagates outward
 
 
 < p align = "center">
-
 < img src = "images/stone_in_water.png" width = "400" align = "center">
-
 < /p >
 
 
