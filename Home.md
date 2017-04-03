@@ -13,3 +13,5 @@ Figure 1: Waves produced by a stone dropped vertically into a pond (Stone Water 
 
 
 [**3.0 The Structure of the code**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki/The-structure-of-the-Code)
+
+[**4.0 References**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki/References)
