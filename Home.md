@@ -9,4 +9,7 @@ As a stone dropped vertically into a pond produces waves that propagates outward
 [[/images/stone.jpeg]]
 
 
-[**Governing Equations**](https://www.google.com)
+[**2.0 Governing Equations**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki/Governing-Equations)
+
+
+[**3.0 The Structure of the code**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki/Governing-Equations)
