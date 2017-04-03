@@ -19,27 +19,66 @@ These radiation pattern changes with different sources and equations have been d
 
 a.	**Single Couple**
 
+
+<p align "center">
+[[/images/Rad_Single.png]]
+
+
 b.	**Double Couple**
+
+
+<p align "center">
+[[/images/Rad_Double.png]]
 
 c.	**Force Dipole**
 
+
+<p align "center">
+[[/images/Rad_Force_dipole.png]]
+
 d.	**Point force**
+
+
+<p align "center">
+[[/images/Rad_Point.png]]
 
 
 The displacement (amplitude) of the waves can also be modeled using the following equations for different sources as they propagate from the source. 
 
 a.	**Single Couple**
 
+
+<p align "center">
+[[/images/displ_Single.png]]
+
+
+
 b.	**Double Couple**
+
+
+<p align "center">
+[[/images/displ_Double.png]]
+
 
 c.	**Force Dipole**
 
+
+<p align "center">
+[[/images/displ_Force_dipole.png]]
+
+
 d.	**Point force**
 
+<p align "center">
+[[/images/displ_Point.png]]
 
 **3.0 The structure of the Code**
 
-Insert figure 3
+
+<p align "center">
+[[/images/Structure.png]]
+
+
 
 The structure of the code comprises of some input data into a system of codes to produce output files (Fig. 3). These output files will be post-processed using MATLAB or Paraview for visualization. The components of the code are discussed in the following subsections.
 
@@ -69,7 +108,11 @@ h.	Moment, C1
 
 The system is the heart of the code. The code is written in C++. The flow chart of the system is discussed below and the flow chart in figure 4.
 
-insert figure 4
+
+<p align "center">
+[[/images/flow_chart.png]]
+
+
 
 
 
