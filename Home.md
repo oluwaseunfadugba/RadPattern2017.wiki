@@ -21,7 +21,7 @@ a.	**Single Couple**
 
 
 <p align "center">
-[[/images/Rad_Single.png | width= 50]]
+[[/images/Rad_Single.png | width= 2]]
 
 
 b.	**Double Couple**
