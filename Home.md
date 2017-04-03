@@ -5,6 +5,10 @@ As a stone dropped vertically into a pond produces waves that propagates outward
 
 Insert figure 1
 
+
+
+
+
 **Governing equations**
 
 Insert figure 2
